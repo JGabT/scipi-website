@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <meta name="theme-color" content="#5A0B16" />
+    <title>Sci-π — Science &amp; Mathematics Organization | ANHS</title>
+    <meta
+      name="description"
+      content="Sci-π is the Science and Mathematics organization of Agusan National High School — a community of Senior High School learners who explore, discover, and innovate."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Sci-π — Science &amp; Mathematics Organization | ANHS"
+    />
+    <meta
+      property="og:description"
+      content="Where science meets curiosity. Explore the programs, officers, and Constitution of Sci-π at Agusan National High School."
+    />
+    <meta property="og:image" content="https://scipi-anhs.pages.dev/og.jpg" />
+    <meta property="og:image:width" content="960" />
+    <meta property="og:image:height" content="541" />
+    <meta
+      property="og:image:alt"
+      content="Sci-π — ANHS Senior High School Science and Mathematics Club cover image."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://scipi-anhs.pages.dev/og.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=Manrope:wght@300..800&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      ;(() => {
+        try {
+          const saved = localStorage.getItem('scipi-theme')
+          const dark =
+            saved === 'dark' ||
+            (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)
+          document.documentElement.classList.toggle('dark', dark)
+          document.documentElement.style.colorScheme = dark ? 'dark' : 'light'
+        } catch {
+          /* noop */
+        }
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
